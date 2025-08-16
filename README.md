@@ -1,0 +1,72 @@
+## Hi there 👋
+
+<!--
+**sugam-eng/sugam-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
+# Sugam K N
+
+🌱 Growing as a Developer | Open to Opportunities
+
+---
+
+## About Me
+
+I am a passionate and detail-oriented fresher seeking entry-level opportunities in software development. My proficiency covers:
+
+- **Languages & Web:**  
+  Python, HTML, CSS, JavaScript
+
+- **Frontend:**  
+  React.js
+
+- **Backend & Frameworks:**  
+  Node.js, Express.js
+
+- **Databases:**  
+  MySQL, MongoDB
+
+- **AI & ML:**  
+  Artificial Intelligence, Machine Learning, NumPy, pandas
+
+- **Cloud:**  
+  Microsoft Azure
+
+I am eager to contribute to innovative projects, learn from experienced teams, and continuously grow as a developer.
+
+---
+
+## 📫 Connect with Me
+
+- [LinkedIn: Sugam K N](https://www.linkedin.com/in/sugamkn/)
+
+---
+
+## ⚡ Skills
+
+- Python, JavaScript, HTML, CSS
+- React.js, Node.js, Express.js
+- MySQL, MongoDB
+- Artificial Intelligence, Machine Learning
+- NumPy, pandas
+- Microsoft Azure
+
+---
+
+## 🚀 Looking For
+
+- Entry-level software development roles
+- Internship or full-time opportunities
+- Projects to collaborate and learn
+
+Let's connect and explore how we can work together!
